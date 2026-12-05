@@ -238,4 +238,5 @@ dialog::backdrop{background:#000b}
 @media(prefers-reduced-motion:reduce){.hero-socials a{transition:none}.hero-socials a:hover{transform:none}}
 /* Equal-sized CTAs sit in the clear lower-left area of every banner. */
 .bio-banner>.bio-banner-button,.bio-community>.bio-banner-button{position:absolute;left:6%;top:68%;bottom:auto;width:40%;height:15%;min-height:0;box-sizing:border-box;padding:2px 4px;font-size:clamp(10px,3.1cqw,15px);line-height:1.15;border-radius:7px;white-space:nowrap;margin:0}
-@media(max-width:600px){.bio-banners{gap:6px;padding-bottom:36px}.bio-banner{display:block}.bio-banner>.bio-banner-button{border-radius:6px;box-shadow:0 0 10px #c9ff9b70,0 0 4px #e8ffd780,inset 0 1px 0 #fff}}
+@media(max-width:600px){.bio-banners{gap:6px;padding-bottom:36px}.bio-banner{display:block}.bio-banner>.bio-banner-button{border-radius:6px;box-shadow:0 0 10px #c9ff9b70,0 0 4px #e8ffd780,inset 0 1px 0 #fff}}/* Catalog and maintenance artwork have a higher clear area than the community banner. */
+.bio-banner:nth-child(1)>.bio-banner-button,.bio-banner:nth-child(2)>.bio-banner-button{top:63%}
