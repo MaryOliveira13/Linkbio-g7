@@ -16,7 +16,7 @@ export const config = {
   name: 'G7 Scooters',
   logo: '/media/g7.webp',
   opening: {
-    image: '/media/g7-opening-store-light.webp',
+    image: '/media/g7-opening-grupo7.webp',
   },
   catalog: 'https://g7scooters.vercel.app/',
   workshop: '',

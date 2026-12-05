@@ -230,3 +230,9 @@ dialog::backdrop{background:#000b}
 
 .fan-sound-toggle{min-width:44px;min-height:44px;touch-action:manipulation}.fan-navigation button,.bio-banner,.fan-instagram{touch-action:manipulation}.video-fan-stage{height:auto;aspect-ratio:1 / 1.05;min-height:0}.fan-dots button{width:18px;height:36px}
 .video-fan-stage{pointer-events:none}.video-fan-card[data-active=true],.fan-sound-toggle{pointer-events:auto}.arrival.arrival-visible{filter:none}
+.hero-socials{display:flex;align-items:center;justify-content:center;gap:14px;margin:18px auto 0}
+.hero-socials a{display:grid;place-items:center;width:44px;height:44px;border:1px solid #c7f4a840;border-radius:50%;color:#c7f4a8;background:#10180e;transition:background .2s,transform .2s,border-color .2s}
+.hero-socials svg{display:block;width:23px;height:23px}
+.hero-socials a:hover{background:#23351b;border-color:#a6ff00;transform:translateY(-2px)}
+.hero-socials a:focus-visible{outline:2px solid #a6ff00;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.hero-socials a{transition:none}.hero-socials a:hover{transform:none}}

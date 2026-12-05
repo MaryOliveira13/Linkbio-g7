@@ -25,25 +25,25 @@ function App() {
         <Opening />
         <nav className="bio-banners" aria-label="Catálogo, manutenção e comunidade">
           <a className="bio-banner" href={config.catalog} target="_blank" rel="noreferrer" aria-label="Ver catálogo de motos elétricas">
-            <img src="/media/banner-catalog.webp" width="1080" height="500" alt="Nosso catálogo de moto elétrica" />
+            <img src="/media/banner-catalog-701.webp" width="1080" height="500" alt="Nosso catálogo de moto elétrica" />
             <span className="bio-banner-button">Ver catálogo</span>
           </a>
           <a className="bio-banner" href="https://serviicog7.vercel.app/" target="_blank" rel="noreferrer" aria-label="Conhecer manutenção de motos elétricas">
-            <img src="/media/banner-maintenance.webp" width="1080" height="500" alt="Manutenção de moto elétrica" />
+            <img src="/media/banner-maintenance-e60.webp" width="1080" height="500" alt="Manutenção de moto elétrica" />
             <span className="bio-banner-button">Manutenção</span>
           </a>
           <a className="bio-banner bio-community" href="https://chat.whatsapp.com/JiQhQVDkOgNJXKZm69jxPc" target="_blank" rel="noreferrer" aria-label="Entrar na comunidade G7 no WhatsApp">
-            <img src="/media/banner-community.webp" width="1080" height="500" alt="Nossa comunidade no WhatsApp" />
+            <img src="/media/banner-community-mascote.webp" width="1080" height="500" alt="Nossa comunidade no WhatsApp" />
             <span className="bio-banner-button">Nossa comunidade</span>
           </a>
         </nav>
         <Location />
-        <section className="brand-strip" aria-label="G7: moto elétrica, qualidade, melhor preço e família">
+        <section className="brand-strip" aria-label="G7 SCOOTERS: A FAMÍLIA QUE MAIS CRESCE">
           {[false, true].map(secondary => (
             <div className={secondary ? 'brand-ribbon brand-ribbon-secondary' : 'brand-ribbon'} key={String(secondary)} aria-hidden="true">
               <div className="brand-track">
                 {[0, 1].map(group => <div className="brand-group" key={group}>
-                  {['Moto elétrica', 'Qualidade', 'Melhor preço', 'Família', 'G7', 'Mobilidade', 'Liberdade'].map(word => <span key={word}>{word}<b>{secondary ? '·' : '/'}</b></span>)}
+                  {Array.from({ length: 4 }, (_, index) => <span key={index}>G7 SCOOTERS: A FAMÍLIA QUE MAIS CRESCE<b>{secondary ? '·' : '/'}</b></span>)}
                 </div>)}
               </div>
             </div>

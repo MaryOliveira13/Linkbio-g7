@@ -12,7 +12,7 @@ export function Location() {
       </div>
       <article className="g7-location__card">
         <div className="g7-location__brand">
-          <img src="/media/loja-google-maps.webp" alt="Fachada real da loja G7 Scooters em Cedral" loading="lazy" />
+          <img src="/media/loja-fachada-anexada.webp" alt="Fachada da G7 Scooters com scooters em exposição" loading="lazy" />
           <span>LOJA FÍSICA</span>
         </div>
         <div className="g7-location__details">
